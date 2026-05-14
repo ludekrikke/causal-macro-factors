@@ -1,0 +1,17 @@
+column,adf_stat,p_value,is_stationary,n_lags_used
+yield_slope,-1.6477,0.4582,False,1
+credit_spread,-2.1256,0.2343,False,0
+term_spread,-2.4776,0.121,False,0
+realized_vol,-1.5573,0.505,False,0
+ip_growth,-1.5212,0.523,False,5
+cpi_inflation,-2.3096,0.1689,False,0
+fedfunds_level,-2.6298,0.087,False,2
+fedfunds_change,-2.2353,0.1937,False,1
+unemp_level,-1.7258,0.4179,False,0
+unemp_change,-0.205,0.9379,False,9
+Mkt_RF,-6.4142,0.0,True,1
+SMB,-4.7519,0.0001,True,3
+HML,-6.1519,0.0,True,0
+RMW,-4.5896,0.0001,True,2
+CMA,-5.9932,0.0,True,0
+UMD,-8.7681,0.0,True,0

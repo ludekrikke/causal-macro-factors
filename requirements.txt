@@ -1,0 +1,18 @@
+# Core data & stats
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14      # Granger causality, ADF tests
+
+# Visualization
+matplotlib>=3.7
+networkx>=3.1          # directed graph plots
+
+# Causal discovery (temporal DAG recovery)
+lingam>=1.12           # pip install lingam  — VARLiNGAM, Python 3.11+ compatible
+                       # causalnex dropped: requires Python < 3.11
+                       # gcastle dropped: DYNOTEARS removed from v1.0.4 public API
+statsmodels>=0.14.4    # required by lingam; 0.14.4+ supports scipy 1.15+
+
+# Data loading (already in Projects 2 & 3 environment)
+pyarrow>=12.0          # parquet support
